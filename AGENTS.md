@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio architecture
+- Keep the portfolio at the index route with native section anchors; the required TanStack bootstrap remains, with no additional routing library or backend.
+- Keep all visitor-facing text in the typed translation dictionary and update language metadata after hydration; this prevents SSR mismatches and makes every language complete.
+- Store only the language preference, guarded against blocked browser storage; no other client persistence is needed.
+- Prerender the public index and use relative Vite assets to support static hosting without a running application server.
+- Keep unfilled contacts as non-interactive placeholders until a valid address or profile URL is supplied; fabricated mail links would be broken or misleading.
+- Define editorial visual styles and tokens in the global stylesheet and reuse the portfolio section components to keep presentation consistent.
