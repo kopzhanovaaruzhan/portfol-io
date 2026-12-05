@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowDown, ArrowRight, ArrowUp, ArrowUpRight, Code2, Clapperboard, GraduationCap, Check, Mail, Github, Linkedin, ShieldCheck, Braces, Layers3 } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowUp, ArrowUpRight, Code2, Clapperboard, GraduationCap, Check, Mail, Github, ShieldCheck, Braces, Layers3 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Header } from './Header';
 import { Section } from './Section';
@@ -62,7 +62,7 @@ export function Portfolio() {
 
       <Section id="education" number="01" label={t.labels.education} title={t.headings.education}>
         <div className="university-row"><div className="university-icon"><GraduationCap /></div><div><div className="university-title"><h3>{t.university}</h3><span className="year-label">{t.year}</span></div><p className="university-full">{t.universityFull}</p></div></div>
-        <div className="education-details"><div><p className="detail-label">{t.degree}</p><p className="major">{t.major}</p></div><div className="high-school"><p className="detail-label">{t.highSchool}</p><p className="placeholder-text">{t.highSchoolPlaceholder}</p></div></div>
+        <div className="education-details"><div><p className="detail-label">{t.degree}</p><p className="major">{t.major}</p></div><div className="high-school"><p className="detail-label">{t.highSchool}</p><p className="high-school-name">{t.highSchoolName}</p></div></div>
       </Section>
 
       <Section id="subjects" number="02" label={t.labels.subjects} title={t.headings.subjects} className="subjects-section">
@@ -78,7 +78,10 @@ export function Portfolio() {
 
       <Section id="projects" number="04" label={t.labels.projects} title={t.headings.projects} className="projects-section">
         <p className="section-description">{t.projectsIntro}</p>
-        <div className="project-grid">{[Braces, Layers3].map((Icon, i) => <article className="project-card" key={i}><div className={`project-art project-art-${i}`} aria-hidden="true"><span className="project-art-number">0{i + 1}</span><Icon /><span className="project-corner">↗</span></div><div className="project-body"><p className="project-status">{t.upcoming}</p><h3>{t.projectPlaceholder}</h3><p>{t.projectDescription}</p><span className="project-link-slot">{t.projectLink}<ArrowUpRight aria-hidden="true" /></span></div></article>)}</div>
+        <div className="project-grid">{t.projects.map((project, i) => {
+          const Icon = i === 0 ? Braces : Layers3;
+          return <article className="project-card" key={project.title}><div className={`project-art project-art-${i}`} aria-hidden="true"><span className="project-art-number">0{i + 1}</span><Icon /><span className="project-corner">↗</span></div><div className="project-body"><p className="project-tag">{project.tag}</p><h3>{project.title}</h3><p>{project.description}</p>{project.url && <a className="project-link-slot" href={project.url} target="_blank" rel="noopener noreferrer">{t.projectLink}<ArrowUpRight aria-hidden="true" /></a>}</div></article>;
+        })}</div>
       </Section>
 
       <Section id="plans" number="05" label={t.labels.plans} title={t.headings.plans}>
@@ -88,8 +91,8 @@ export function Portfolio() {
 
       <Section id="contact" number="06" label={t.labels.contact} title={t.headings.contact} className="contact-section">
         <p className="section-description">{t.contactIntro}</p>
-        <div className="contact-email"><Mail aria-hidden="true" /><div><p className="detail-label">{t.email}</p><p>{t.emailPlaceholder}</p><small>{t.emailPending}</small></div></div>
-        <div className="social-placeholders"><span><Github aria-hidden="true" />GitHub<small>{t.profilePending}</small></span><span><Linkedin aria-hidden="true" />LinkedIn<small>{t.profilePending}</small></span></div>
+        <div className="contact-email"><Mail aria-hidden="true" /><div><p className="detail-label">{t.email}</p><a className="contact-address" href={`mailto:${t.emailAddress}`}>{t.emailAddress}</a></div></div>
+        <a className="github-link" href={t.githubUrl} target="_blank" rel="noopener noreferrer"><Github aria-hidden="true" />GitHub<ArrowUpRight aria-hidden="true" /></a>
       </Section>
 
       <section id="privacy" data-section="privacy" className="privacy-section" aria-labelledby="privacy-heading"><div className="privacy-inner"><ShieldCheck aria-hidden="true" /><div><h2 id="privacy-heading">{t.headings.privacy}</h2><p>{t.privacy}</p></div></div></section>

@@ -17,7 +17,7 @@ const buttonVariants = cva(
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
         language: "language-button",
-        editorial: "editorial-button bg-primary text-primary-foreground hover:bg-primary/90",
+        editorial: "editorial-button bg-primary-soft text-primary-foreground hover:bg-primary-soft/85",
         quiet: "quiet-button text-foreground hover:text-primary",
       },
       size: {
