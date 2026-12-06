@@ -36,3 +36,4 @@ use the editor.
 - Prerender the public index and use relative Vite assets to support static hosting without a running application server.
 - Keep unfilled contacts as non-interactive placeholders until a valid address or profile URL is supplied; fabricated mail links would be broken or misleading.
 - Define editorial visual styles and tokens in the global stylesheet and reuse the portfolio section components to keep presentation consistent.
+- Keep only UI components reachable from portfolio imports and their dependency closure; audit source, CSS, and configuration before removing packages so cleanup preserves rendering and tooling.
