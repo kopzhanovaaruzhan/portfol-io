@@ -12,7 +12,7 @@ export function Header({ language, onLanguage }: { language: Language; onLanguag
     <a className="skip-link" href="#main">{t.skip}</a>
     <header className="site-header">
       <div className="header-inner">
-        <a href="#intro" className="brand" aria-label={t.name} onClick={() => setOpen(false)}>
+        <a href="#intro" className="brand" aria-label={`${t.name} — ${t.portfolio}`} onClick={() => setOpen(false)}>
           <span className="brand-monogram" aria-hidden="true">ak<span>.</span></span>
           <span className="brand-caption">{t.portfolio}</span>
         </a>

@@ -268,13 +268,15 @@
   .year-badge svg { width: 23px; }
   .portrait-note { font-size: 11px; }
   .intro-actions { gap: 15px; flex-wrap: wrap; }
-  .interest-list { gap: 18px; font-size: 10px; }
+  .interest-list { gap: 18px; font-size: 11px; }
   .portfolio-section { padding: 48px 24px; }
   .section-shell { grid-template-columns: 1fr; gap: 28px; }
   .section-heading h2 { max-width: none; font-size: 30px; margin-top: 12px; }
   .section-description { margin-bottom: 23px; }
   .privacy-section { padding: 28px 24px; }
   .site-footer { padding: 24px; }
+  .language-button, .eyebrow, .section-number, .detail-label, .university-full, .year-badge small, .technology-tags span, .project-tag, .project-art-number, .interest-list { font-size: 11px; }
+  .site-footer p, .back-top { font-size: 12px; }
 }
 @media (max-width: 560px) {
   .header-inner { padding: 0 18px; gap: 10px; }
@@ -286,26 +288,26 @@
   .tagline { font-size: 19px; margin-top: 18px; }
   .intro-text { font-size: 12px; margin-top: 13px; }
   .intro-actions { margin-top: 23px; gap: 18px; }
-  .editorial-button { padding: 0 17px; height: 44px; font-size: 10px; }
-  .quiet-button { font-size: 10px; gap: 7px; }
+  .editorial-button { padding: 0 17px; height: 44px; font-size: 11px; }
+  .quiet-button { font-size: 11px; gap: 7px; }
   .portrait-area { padding-top: 2px; }
   .portrait-frame { width: 202px; height: 202px; }
   .portrait-note { margin-top: 17px; font-size: 12px; }
   .intro-bottom { min-height: 78px; padding: 17px; gap: 8px; }
   .interest-list { flex-wrap: wrap; gap: 9px 18px; }
-  .interest-list > span { gap: 6px; font-size: 9px; }
+  .interest-list > span { gap: 6px; font-size: 11px; }
   .interest-list svg { width: 14px; height: 14px; }
   .scroll-link { flex-shrink: 0; width: 30px; height: 30px; }
-  .eyebrow { font-size: 9px; }
+  .eyebrow { font-size: 11px; }
   .university-row { gap: 14px; padding: 18px; align-items: flex-start; }
   .university-title { gap: 8px; }
   .university-icon { width: 45px; height: 45px; }
-  .university-full { font-size: 10px; }
-  .year-label { font-size: 8px; padding: 3px 8px; }
+  .university-full { font-size: 11px; }
+  .year-label { font-size: 11px; padding: 3px 8px; }
   .major { font-size: 13px; }
   .education-details { padding: 20px; }
   .subject-group summary { padding: 15px 13px; gap: 9px; font-size: 11px; }
-  .subject-count { font-size: 8px; }
+  .subject-count { font-size: 11px; }
   .subject-group summary > svg:first-child { display: none; }
   .subject-group ul { padding-left: 27px; padding-right: 18px; }
   .learning-note { padding: 18px; }
@@ -320,7 +322,7 @@
   .contact-email { padding: 20px; }
   .contact-address { font-size: 17px; }
   .site-footer { gap: 14px; flex-wrap: wrap; }
-  .site-footer p { font-size: 9px; max-width: 180px; }
+  .site-footer p { font-size: 12px; max-width: 180px; }
   .back-top { margin-left: auto; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *,*::before,*::after { animation: none !important; transition: none !important; } }
