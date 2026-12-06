@@ -181,14 +181,14 @@
 .achievement p { font-size: 12px; }
 .projects-section { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: color-mix(in oklch, var(--primary-soft) 11%, var(--background)); }
 .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch; }
-.project-card { min-width: 0; background: var(--card); border: 1px solid var(--border); border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-card); transition: transform 200ms, box-shadow 200ms; }
+.project-card { display: flex; flex-direction: column; min-width: 0; background: var(--card); border: 1px solid var(--border); border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-card); transition: transform 200ms, box-shadow 200ms; }
 .project-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
 .project-art { position: relative; aspect-ratio: 1.85; display: grid; place-items: center; background: var(--gradient-art); color: var(--primary); border-bottom: 1px solid var(--border); }
 .project-art-1 { background: linear-gradient(135deg, var(--mint-surface), var(--mint)); color: var(--foreground); }
 .project-art > svg { width: 52px; height: 52px; stroke-width: 1.2; }
 .project-art-number { position: absolute; left: 16px; top: 12px; font-size: 10px; font-weight: 700; }
 .project-corner { position: absolute; bottom: 7px; right: 12px; font-size: 20px; }
-.project-body { display: flex; flex-direction: column; height: calc(100% - 142px); padding: 22px; }
+.project-body { display: flex; flex-direction: column; flex: 1; height: auto; padding: 22px; }
 .project-tag { align-self: flex-start; color: var(--foreground); background: var(--peach); border-radius: 999px; padding: 4px 10px; font-size: 9px; font-weight: 600; line-height: 1.5; margin-bottom: 12px; }
 .project-body h3 { font-size: 20px; font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
 .project-body > p:not(.project-tag) { margin-top: 12px; font-size: 12px; line-height: 1.8; color: var(--muted-foreground); }
